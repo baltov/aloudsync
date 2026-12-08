@@ -2,6 +2,17 @@
 
 Listen to an audiobook on your Kindle while the page follows the narrator.
 
+<a href="docs/demo.mp4"><img src="docs/demo.png" width="309" alt="A page of Alice's Adventures in Wonderland on a Kindle, with the sentence being read underlined"></a>
+
+**[Watch the demo with sound](docs/demo.mp4)** (1 min 47 s): the first
+chapter of *Alice's Adventures in Wonderland*, played at 0.8× on a Kindle
+Paperwhite 5. The picture is the Kindle's screen, recorded while the plugin
+ran; the sound is the same recording, at the position the player was
+playing. Text from [Project Gutenberg](https://www.gutenberg.org/ebooks/11),
+reading by StudioMike for
+[LibriVox](https://archive.org/details/alicesadventuresinwonderland_1902_librivox),
+both in the public domain.
+
 aloudsync is a KOReader plugin for jailbroken Kindles. It plays an audiobook
 through the Kindle's Bluetooth headphones, turns the page when the narrator
 does, and underlines the sentence being read. Everything runs on the Kindle:
