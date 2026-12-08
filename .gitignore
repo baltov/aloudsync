@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.zip
+out/
+*.asr/
+*.words.txt
+*.words.bin
+*.report.txt
+.DS_Store
+dist/

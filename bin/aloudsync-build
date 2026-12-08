@@ -1,0 +1,12 @@
+#!/bin/sh
+# aloudsync-build: word timings for a book and its audiobook, for the Kindle
+# plugin. See tools/build_sync.py, or run with --help.
+self=$0
+while [ -L "$self" ]; do
+    link=$(readlink "$self")
+    case $link in
+        /*) self=$link ;;
+        *) self=$(dirname "$self")/$link ;;
+    esac
+done
+exec python3 "$(dirname "$self")/../tools/build_sync.py" "$@"
