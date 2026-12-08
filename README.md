@@ -91,9 +91,12 @@ Then use either the app or the command.
 
 **The app.** Download `Aloud-Sync-mac.zip` from the [Releases](../../releases)
 page, unzip it and move **Aloud Sync** to your Applications folder. Drop the
-EPUB and the audiobook on it, or open it and choose both files. The work runs
-in a Terminal window, where you can follow it. The first time, macOS asks
-whether Aloud Sync may control Terminal: allow it.
+EPUB and the audiobook on it, or open it and choose both files. It then asks
+where to save the timing files: the book's folder is offered, and the
+dialog's New Folder button makes a new one. The work runs in a Terminal
+window, where you can follow it, and the folder opens in Finder when it is
+done. The first time, macOS asks whether Aloud Sync may control Terminal:
+allow it.
 
 The app is not signed by a registered developer, so macOS refuses to open it
 the first time. Right-click it and choose Open, or allow it in System
@@ -109,9 +112,9 @@ aloudsync-build "The Book.epub" "The Book.m4b"
 The two files may come in either order. If the audiobook sits next to the
 EPUB under the same name, you can leave it out.
 
-Either way, `The Book.words.txt`, `The Book.words.bin` and
-`The Book.report.txt` are written next to the EPUB (add `-o FOLDER` to put
-them elsewhere). The report says how many of the book's words were found in
+The command writes `The Book.words.txt`, `The Book.words.bin` and
+`The Book.report.txt` next to the EPUB (add `-o FOLDER` to put them
+elsewhere). The report says how many of the book's words were found in
 the audio. Above 90 % the page follows well; much less usually means that
 the EPUB and the audiobook are different editions.
 
